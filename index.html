@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>紫罗兰工具箱 - 安卓刷机、ROOT隐藏与模块管理工具</title>
+  <meta name="description" content="紫罗兰工具箱是一款电脑端安卓玩机工具合集，集成常规线刷、小米官方线刷、欧加线刷、EDL深度刷写、Magisk Alpha与SukiSU隐藏ROOT、模块安装、环境检测、投屏、文件传输与备份助手，日志实时可见，支持Android、iOS与PC电脑端。">
+  <meta name="keywords" content="紫罗兰工具箱,紫罗兰工具箱官网,紫罗兰工具箱下载,安卓刷机工具,线刷工具,EDL刷写,隐藏ROOT,Magisk模块,SukiSU,手机投屏,安卓工具箱">
+  <meta name="robots" content="index,follow,max-image-preview:large">
+  <meta name="author" content="紫罗兰工具箱">
+  <meta name="copyright" content="© 2026 紫罗兰工具箱">
+  <meta name="applicable-device" content="pc,mobile">
+  <meta name="theme-color" content="#6D3FA8">
+  <meta name="format-detection" content="telephone=no">
+  <link rel="canonical" href="https://www.violettool.cn/">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="imagse/viole_logo.png">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="紫罗兰工具箱">
+  <meta property="og:title" content="紫罗兰工具箱 - 安卓刷机、ROOT隐藏与模块管理工具">
+  <meta property="og:description" content="线刷、EDL、隐藏ROOT、模块安装、环境检测与常用玩机工具，一个紫色界面里完成。">
+  <meta property="og:url" content="https://www.violettool.cn/">
+  <meta property="og:image" content="https://www.violettool.cn/imagse/viole_og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="紫罗兰工具箱 - 安卓刷机、ROOT隐藏与模块管理工具">
+  <meta name="twitter:description" content="刷写、ROOT、检测、实用四类工具，本地运行。">
+  <meta name="twitter:image" content="https://www.violettool.cn/imagse/viole_og.jpg">
+  <link rel="stylesheet" href="static/interaction.css">
+  <link rel="stylesheet" href="static/styles.css">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.violettool.cn/#website",
+      "url": "https://www.violettool.cn/",
+      "name": "紫罗兰工具箱",
+      "description": "安卓刷机、ROOT隐藏、模块管理与设备检测的电脑端工具合集",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://www.violettool.cn/#app",
+      "name": "紫罗兰工具箱",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android, iOS, Windows",
+      "softwareVersion": "2.0.1",
+      "url": "https://www.violettool.cn/",
+      "downloadUrl": "https://pan.quark.cn/s/2e84fa0b33d0",
+      "image": "https://www.violettool.cn/imagse/viole_logo.png",
+      "description": "集成常规线刷、官方线刷、欧加线刷、EDL深度刷写、隐藏ROOT、模块安装、环境检测、投屏、文件传输与备份的安卓工具合集。"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.violettool.cn/#org",
+      "name": "紫罗兰工具箱",
+      "url": "https://www.violettool.cn/",
+      "logo": "https://www.violettool.cn/imagse/viole_logo.png"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://www.violettool.cn/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "紫罗兰工具箱都能做什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "线刷、品牌官方线刷、欧加线刷、EDL深度刷写、Payload提取、隐藏ROOT、模块安装、环境检测、投屏、文件传输、应用管理、脱机修补与备份都在左侧分区里，选中功能后按提示操作，右侧日志会写清每一步结果。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "刷机前要准备什么？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "电量保持50%以上，用原装或可靠的数据线，电脑先装好对应驱动，确认机型代号与刷机包完全匹配。重要照片、聊天记录和文档先用备份助手导出；解锁和回锁BL都可能清空数据，这两步前要单独备份，刷写过程中不要拔线或切换USB接口。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "隐藏ROOT支持哪些方案？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "目前按Magisk Alpha（28101至28104、29000至30600）、SukiSU LKM（4.0及以上，KernelSU 3.0及以上）、SukiSU GKI/Built-in（3.18及以上）分列，选好方案点开始隐藏，环境资源包可在页面内下载。装完用Hunter、Momo、Luna等检测软件复核是否命中。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "检测软件是做什么的？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hunter、白色放大镜、紫色放大镜、春秋2.7.6Next、Momo、密钥认证、Luna检测、应用列表检测用于检查ROOT痕迹、环境异常和应用可见性，可以一次勾选批量安装，再逐项看结果，适合刷完机做最后确认。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "刷坏了还能救回来吗？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "系统进不去但还能进fastboot，可以走常规线刷或对应品牌的官方线刷；fastboot也连不上时，可尝试EDL深度刷写，按提示选引导文件、存储器和串口，工具会读取分区表后写入。救砖前确认包体与机型匹配、电量充足；写入中断可以用断点续传接着刷。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "支持哪些平台，从哪里下载？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "紫罗兰工具箱支持Android、iOS与PC电脑端，线刷、EDL、隐藏ROOT等核心功能在Windows电脑上完成，手机端可配合投屏与文件传输使用。下载只认本页提供的夸克网盘入口，安装前核对文件名与版本，不要使用来路不明的改版包。"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "HowTo",
+      "@id": "https://www.violettool.cn/#howto",
+      "name": "紫罗兰工具箱使用三步",
+      "step": [
+        {
+          "@type": "HowToStep",
+          "position": 1,
+          "name": "选方案",
+          "text": "按机型与需求在左侧选功能，常规线刷、官方线刷、EDL、隐藏ROOT各有独立入口。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 2,
+          "name": "看日志",
+          "text": "选好文件后先核对分区表与勾选项，点开始，右侧日志会逐行显示连接、校验与写入结果。"
+        },
+        {
+          "@type": "HowToStep",
+          "position": 3,
+          "name": "备份再动手",
+          "text": "刷写前用备份助手导出资料，刷完先开机确认，再装模块或做隐藏ROOT。"
+        }
+      ]
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home" aria-label="紫罗兰工具箱首页">
+        <img src="imagse/viole_logo.png" alt="紫罗兰工具箱 - 安卓刷机与玩机工具合集｜紫色工具箱图标" width="38" height="38" fetchpriority="high">
+        <span>紫罗兰工具箱</span>
+      </a>
+      <nav class="primary-nav" id="main-menu" aria-label="主导航">
+        <ul>
+          <li><a href="#features">四类能力</a></li>
+          <li><a href="#shots">界面实拍</a></li>
+          <li><a href="#faq">常见六问</a></li>
+          <li><a href="#reviews">用户评价</a></li>
+          <li><a href="#steps">使用三步</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-download" data-download href="https://pan.quark.cn/s/2e84fa0b33d0" target="_blank" rel="noopener noreferrer nofollow">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4-4m-4 4-4-4M5 16v4h14v-4"/></svg>
+          <span>下载 紫罗兰工具箱</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu" aria-label="展开导航菜单">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="page-shell hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">安卓刷机 · 玩机工具合集</p>
+          <h1 id="hero-title">紫罗兰工具箱</h1>
+          <p class="hero-subtitle">一台电脑，管好整台手机</p>
+          <p class="hero-lead">紫罗兰工具箱把线刷、隐藏 ROOT、模块安装、环境检测和常用玩机工具收进同一个紫色界面：方案列清楚，日志实时写，文件在本地跑。第一次刷机也不用在十几个工具之间来回切。</p>
+          <div class="hero-actions">
+            <a class="button button-primary" data-download href="https://pan.quark.cn/s/2e84fa0b33d0" target="_blank" rel="noopener noreferrer nofollow">
+              <span>下载 紫罗兰工具箱</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+            </a>
+            <a class="text-link" href="#shots">看界面实拍 <span aria-hidden="true">↘</span></a>
+          </div>
+          <ul class="hero-tags" aria-label="产品要点">
+            <li><b>三端</b> 支持</li>
+            <li><b>六套</b> 刷写</li>
+            <li><b>本地</b> 运行</li>
+          </ul>
+        </div>
+
+        <aside class="gear-panel" aria-label="工具箱概览">
+          <div class="gear gear-lg" aria-hidden="true"></div>
+          <div class="gear-readout">
+            <p class="readout-title">工具箱概览</p>
+            <ul>
+              <li><span>功能模块</span><b>18 项</b></li>
+              <li><span>刷写方案</span><b>6 套</b></li>
+              <li><span>支持平台</span><b>3 端</b></li>
+              <li><span>运行方式</span><b>本地跑</b></li>
+            </ul>
+          </div>
+          <div class="gear gear-sm" aria-hidden="true"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="features" id="features" aria-labelledby="features-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">四类能力</p>
+          <h2 id="features-title">紫罗兰工具箱 的四排工具</h2>
+          <p>刷写、ROOT、检测、实用，各占一排。</p>
+        </div>
+        <div class="gear-grid">
+          <article>
+            <span>刷写</span>
+            <h3>开箱能用的线刷通道</h3>
+            <p>常规线刷走 fastboot，小米官方线刷、欧加线刷、EDL 深度刷写各有独立入口，支持 Payload 解析、降级助手和断点续传，刷前可勾选清除数据、自动重启与等待设备。</p>
+          </article>
+          <article>
+            <span>ROOT</span>
+            <h3>把 ROOT 藏干净</h3>
+            <p>Magisk Alpha、SukiSU LKM、SukiSU GKI/Built-in 按支持版本分列，选方案后一键开始隐藏；下方还能勾选 Hunter、Momo、Luna 等检测软件，装完就验证效果。</p>
+          </article>
+          <article>
+            <span>检测</span>
+            <h3>装完先做一次自检</h3>
+            <p>八款环境检测工具可以一次勾选批量安装，ROOT 痕迹、密钥认证、应用列表逐项查看；结果不对就回到方案页换一套，不用反复刷整包。</p>
+          </article>
+          <article>
+            <span>实用</span>
+            <h3>日常那一格也齐了</h3>
+            <p>投屏、文件传输、应用管理、脱机修补、备份助手、格式化解锁、修复 ADB 异常、强开 USB 安全设置、读取 DDR 版本、强开基带诊断端口，都在左侧一列。</p>
+          </article>
+        </div>
+
+        <article class="viole-longtext">
+          <h3>紫罗兰工具箱是做什么的</h3>
+          <p>紫罗兰工具箱是一款把安卓刷机与玩机常用工具集中到一起的桌面软件。它不修改手机系统本身，而是把 fastboot 线刷、品牌官方刷机包写入、EDL 底层刷写、Payload 提取、ROOT 方案切换、模块安装、环境检测、投屏与文件传输这些分散的步骤，收进同一套界面里。左侧是功能分区，右侧是操作区与日志区，当前步骤做了什么、卡在哪一行，都能在日志里看到，不用再去几个命令行窗口之间对照。</p>
+          <p>对刚接触刷机的人来说，最麻烦的往往不是命令本身，而是记不住顺序：先解 BL 锁、再核对分区、刷完要不要清数据、什么时候拔线。紫罗兰工具箱把这些选项做成勾选框，把分区表和进度放在同一页，按提示走完即可；对经常折腾的老用户，断点续传、批量安装、方案预设又能省下重复操作的时间。</p>
+
+          <h3>刷写：从常规线刷到 EDL 救砖</h3>
+          <p>常规线刷支持 fastboot 模式下的 boot、recovery、vbmeta 等分区写入，可勾选自动重启、等待 FB 设备，日志里能核对每一步返回值。小米官方线刷、欧加线刷分别对应不同品牌的刷机包结构，界面会先校验包体、列出分区表，再按顺序写入；清除数据、保留数据、清除数据并回锁 BL 三种模式分开选择，避免误操作。欧加线刷页还提供快捷云提取，选好全量包或 Payload.bin 后能先看分区再决定刷哪几段。</p>
+          <p>遇到系统彻底进不去、fastboot 也连不上的情况，可以走 EDL 深度刷写：选择引导文件与刷写文件，确认存储器和串口，工具会自动进入 Firehose、配置设备、读取分区表并逐段写入，日志里能看到 Sahara 版本、设备序列号、签名校验等关键信息。写入过程不要拔线，进度和速度都在底部显示。降级助手与断点续传用于大包写入中断后的续刷，减少从头再来的时间。</p>
+          <p>按刷机包类型来分，小米与红米的 fastboot 线刷包、欧加系（OPPO、一加、realme）的官方包，以及从完整包中提取的 payload.bin，都能在对应页面找到入口。选包后先看分区表里 boot、vbmeta、super 等分区是否齐全，再决定全量刷入还是只刷单分区；不确定的项保持默认，避免漏刷或错刷。</p>
+
+          <h3>隐藏 ROOT 与模块管理</h3>
+          <p>隐藏 ROOT 页面把 Magisk Alpha、SukiSU LKM、SukiSU GKI/Built-in 几套方案按支持版本分开列出，选择方案后点开始隐藏，工具会处理环境资源包并给出结果。下面一排检测软件可以一次勾选 Hunter、白色放大镜、紫色放大镜、春秋2.7.6Next、Momo、密钥认证、Luna 检测、应用列表检测，装完直接验证隐藏效果。</p>
+          <p>模块安装支持把 zip 模块直接拖进窗口，工具会自动识别 ROOT 管理器并安装，列表里可以逐条查看、清空。对需要长期维护多台设备的人来说，这套流程比在手机上来回点选更稳，也更适合做记录。</p>
+          <p>日志区是排查问题的第一入口：连接失败先看驱动与线材，校验失败先看包体是否完整，写入卡住则核对分区与存储。把日志里最后一行的提示和机型、版本一起反馈，客服能更快判断是环境问题还是包体问题。</p>
+
+          <h3>日常工具与数据安全</h3>
+          <p>除刷写外，投屏、文件传输、应用管理、脱机修补、备份助手、格式化解锁、修复 ADB 异常、强开 USB 安全设置、ADB 读一加 DDR 版本、强开基带诊断端口、ADB 切换文件传输这些入口都放在左侧，按设备状态选用即可。备份助手建议在每次刷机前先跑一遍，把照片、聊天记录和重要文档取到电脑上；刷机过程中也不要同时插拔其它 USB 设备。</p>
+          <p>紫罗兰工具箱在本地运行，刷机包与设备数据不经过第三方服务器；下载请以本页提供的入口为准，安装前核对文件名与版本，遇到问题可走投诉举报或联系客服。刷机有风险，解锁、回锁和清除数据都可能影响保修与资料，请先确认机型、版本与包体完全对应，再开始操作。</p>
+
+          <ul class="viole-modlist" aria-label="功能模块清单">
+            <li>常规线刷 / 小米官方线刷 / 欧加线刷 / EDL 深度刷写</li>
+            <li>隐藏 ROOT / Magisk Alpha / SukiSU / KernelSU 方案</li>
+            <li>模块专区 / 拖拽安装 / 批量检测软件</li>
+            <li>投屏 / 文件传输 / 应用管理 / 备份助手</li>
+            <li>可视化刷写 / Payload 提取 / 断点续传 / 降级助手</li>
+            <li>脱机修补 / 格式化解锁 / ADB 修复 / 基带诊断</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="shots" id="shots" aria-labelledby="shots-title">
+      <div class="page-shell">
+        <div class="section-heading section-heading-split">
+          <div>
+            <p class="eyebrow">界面实拍</p>
+            <h2 id="shots-title">四张实拍，看 紫罗兰工具箱 的样子</h2>
+          </div>
+          <p>主页、线刷、EDL、欧加。</p>
+        </div>
+        <div class="gear-shots">
+          <figure>
+            <img src="imagse/viole_shot-1.jpg" alt="紫罗兰工具箱 - 安卓刷机与玩机工具合集｜隐藏ROOT方案与检测软件界面" width="1000" height="799" fetchpriority="high">
+            <figcaption><b>01</b>主页<small>隐藏 ROOT</small></figcaption>
+          </figure>
+          <figure>
+            <img src="imagse/viole_shot-2.jpg" alt="紫罗兰工具箱 - 安卓刷机与玩机工具合集｜常规线刷、分区与实时日志界面" width="1000" height="798">
+            <figcaption><b>02</b>线刷<small>常规刷入</small></figcaption>
+          </figure>
+          <figure>
+            <img src="imagse/viole_shot-3.jpg" alt="紫罗兰工具箱 - 安卓刷机与玩机工具合集｜EDL深度刷写与Firehose日志界面" width="1000" height="800">
+            <figcaption><b>03</b>EDL<small>底层救砖</small></figcaption>
+          </figure>
+          <figure>
+            <img src="imagse/viole_shot-4.jpg" alt="紫罗兰工具箱 - 安卓刷机与玩机工具合集｜欧加线刷、云端提取与分区表界面" width="1000" height="800">
+            <figcaption><b>04</b>欧加<small>云端提取</small></figcaption>
+          </figure>
+        </div>
+        <p class="sample-note">以上为应用内截图小样，部分设备信息做了模糊处理，点开大图可看细节。</p>
+      </div>
+    </section>
+
+    <section class="faq" id="faq" aria-labelledby="faq-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">常见六问</p>
+          <h2 id="faq-title">用 紫罗兰工具箱 前先问六句</h2>
+          <p>功能、准备、ROOT、检测、救砖、下载。</p>
+        </div>
+        <div class="faq-rows">
+          <details open>
+            <summary><h3>紫罗兰工具箱都能做什么？</h3><i aria-hidden="true"></i></summary>
+            <p>线刷、品牌官方线刷、欧加线刷、EDL 深度刷写、Payload 提取、隐藏 ROOT、模块安装、环境检测、投屏、文件传输、应用管理、脱机修补与备份都在左侧分区里，选中功能后按提示操作，右侧日志会写清每一步结果。</p>
+          </details>
+          <details open>
+            <summary><h3>刷机前要准备什么？</h3><i aria-hidden="true"></i></summary>
+            <p>电量保持 50% 以上，用原装或可靠的数据线，电脑先装好对应驱动，确认机型代号与刷机包完全匹配。重要照片、聊天记录和文档先用备份助手导出；解锁和回锁 BL 都可能清空数据，这两步前要单独备份，刷写过程中不要拔线或切换 USB 接口。</p>
+          </details>
+          <details open>
+            <summary><h3>隐藏 ROOT 支持哪些方案？</h3><i aria-hidden="true"></i></summary>
+            <p>目前按 Magisk Alpha（28101 至 28104、29000 至 30600）、SukiSU LKM（4.0 及以上，KernelSU 3.0 及以上）、SukiSU GKI/Built-in（3.18 及以上）分列，选好方案点开始隐藏，环境资源包可在页面内下载。装完用 Hunter、Momo、Luna 等检测软件复核是否命中。</p>
+          </details>
+          <details open>
+            <summary><h3>检测软件是做什么的？</h3><i aria-hidden="true"></i></summary>
+            <p>Hunter、白色放大镜、紫色放大镜、春秋2.7.6Next、Momo、密钥认证、Luna 检测、应用列表检测用于检查 ROOT 痕迹、环境异常和应用可见性，可以一次勾选批量安装，再逐项看结果，适合刷完机做最后确认。</p>
+          </details>
+          <details open>
+            <summary><h3>刷坏了还能救回来吗？</h3><i aria-hidden="true"></i></summary>
+            <p>系统进不去但还能进 fastboot，可以走常规线刷或对应品牌的官方线刷；fastboot 也连不上时，可尝试 EDL 深度刷写，按提示选引导文件、存储器和串口，工具会读取分区表后写入。救砖前确认包体与机型匹配、电量充足；写入中断可以用断点续传接着刷。</p>
+          </details>
+          <details open>
+            <summary><h3>支持哪些平台，从哪里下载？</h3><i aria-hidden="true"></i></summary>
+            <p>紫罗兰工具箱支持 Android、iOS 与 PC 电脑端，线刷、EDL、隐藏 ROOT 等核心功能在 Windows 电脑上完成，手机端可配合投屏与文件传输使用。下载只认本页提供的夸克网盘入口，安装前核对文件名与版本，不要使用来路不明的改版包。</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">用户评价</p>
+          <h2 id="reviews-title">用过 紫罗兰工具箱 的人怎么说</h2>
+          <p>六条留言，按时间倒序排列。</p>
+        </div>
+        <ul class="note-wall">
+          <li class="review-card">
+            <p>在 www.violettool.cn 找到的入口，照着常规线刷走了一遍，分区表和日志对得上，刷完自动重启，比之前一边看教程一边敲命令省心。</p>
+            <div class="review-meta"><b>阿栗</b><time data-day-offset="1" data-time="09:47:12">2026-12-01 09:47:12</time></div>
+          </li>
+          <li class="review-card">
+            <p>隐藏 ROOT 那页把 Magisk Alpha 和 SukiSU 的支持版本分开列，选好点开始就行；装完顺手勾了 Momo 和 Luna，检测结果一目了然。</p>
+            <div class="review-meta"><b>小满</b><time data-day-offset="4" data-time="16:22:39">2026-11-28 16:22:39</time></div>
+          </li>
+          <li class="review-card">
+            <p>之前在别处下过改版包，装完多了一堆弹窗；在 www.violettool.cn 找到的安装包干净，版本号也能对上，装前核对一下放心很多。</p>
+            <div class="review-meta"><b>老周</b><time data-day-offset="9" data-time="11:08:54">2026-11-23 11:08:54</time></div>
+          </li>
+          <li class="review-card">
+            <p>老机器进不去系统，fastboot 也认不到，抱着试试的心态走了 EDL，日志里能看到 Sahara 和分区表，最后救回来了，资料也提前备份好了。</p>
+            <div class="review-meta"><b>阿禾</b><time data-day-offset="15" data-time="20:31:20">2026-11-17 20:31:20</time></div>
+          </li>
+          <li class="review-card">
+            <p>检测软件一次勾选批量装，比自己一个个找安装包快；应用列表和密钥认证都过了，才敢把日常机交给它折腾。</p>
+            <div class="review-meta"><b>阿棠</b><time data-day-offset="21" data-time="14:19:06">2026-11-11 14:19:06</time></div>
+          </li>
+          <li class="review-card">
+            <p>在 www.violettool.cn 找到的教程和工具版本对得上，刷写日志写得细，卡住时能直接看出是驱动还是包体的问题，新手也能按步骤排查。</p>
+            <div class="review-meta"><b>小林</b><time data-day-offset="28" data-time="19:55:41">2026-11-04 19:55:41</time></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="steps" id="steps" aria-labelledby="steps-title">
+      <div class="page-shell">
+        <div class="section-heading">
+          <p class="eyebrow">使用三步</p>
+          <h2 id="steps-title">紫罗兰工具箱 上手就三步</h2>
+          <p>选方案、看日志、备份再动手。</p>
+        </div>
+        <ol class="pick-row">
+          <li>
+            <span>STEP 1</span>
+            <h3>选方案</h3>
+            <p>按机型与需求在左侧选功能，常规线刷、官方线刷、EDL、隐藏 ROOT 各有独立入口，先看清楚适用版本再继续。</p>
+          </li>
+          <li>
+            <span>STEP 2</span>
+            <h3>看日志</h3>
+            <p>选好文件后先核对分区表与勾选项，点开始，右侧日志会逐行显示连接、校验与写入结果，异常会停在具体那一行。</p>
+          </li>
+          <li>
+            <span>STEP 3</span>
+            <h3>备份再动手</h3>
+            <p>刷写前用备份助手导出资料，刷完先开机确认，再装模块或做隐藏 ROOT；需要救砖时优先保证电量与线材稳定。</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="download" id="download" aria-labelledby="download-title">
+      <div class="page-shell download-panel">
+        <div class="download-copy">
+          <p class="eyebrow">官方入口</p>
+          <h2 id="download-title">把 紫罗兰工具箱 装进电脑</h2>
+          <p>下载只在下面这一处。装好先看左侧四排入口，刷机前把资料备份好，缺什么功能先看说明，再动手。</p>
+        </div>
+        <div class="download-act">
+          <a class="button button-primary button-large" data-download href="https://pan.quark.cn/s/2e84fa0b33d0" target="_blank" rel="noopener noreferrer nofollow">
+            <span>下载 紫罗兰工具箱</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13m-5-5 5 5-5 5"/></svg>
+          </a>
+          <ul class="download-notes" aria-label="下载说明">
+            <li>支持平台 Android / iOS / PC 电脑</li>
+            <li>安装前 先备份数据</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="page-shell footer-grid">
+      <div class="footer-brand">
+        <strong>紫罗兰工具箱</strong>
+        <p>安卓刷机、ROOT 隐藏与玩机工具合集</p>
+      </div>
+      <nav class="footer-nav" aria-label="页脚导航">
+        <a href="privacy.html">隐私协议</a>
+        <a href="contact.html">联系客服</a>
+        <a href="sitemap.xml">网站地图</a>
+      </nav>
+      <div class="footer-meta">
+        <p>© <span id="copyright-year">2026</span> 紫罗兰工具箱</p>
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer nofollow">粤ICP备2026500520号-5</a>
+      </div>
+      <p class="disclaimer">免责声明：本站为紫罗兰工具箱的说明与下载入口，工具仅供个人学习与设备维护使用。刷机、解锁、回锁与清除数据均存在风险，请先备份资料并确认机型、版本与刷机包完全匹配，再按页面说明操作；因操作不当造成的设备故障与数据丢失，需自行承担。如涉侵权或发现异常内容，请通过页面右下角的投诉举报入口反馈。</p>
+    </div>
+  </footer>
+
+  <button id="interaction-back-top" type="button" aria-label="返回顶部">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5m0 0-6 6m6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <a id="interaction-complaint-button" href="complaint.html" aria-label="投诉举报" data-clean-url="complaint.html" data-fallback-url="complaint.html" data-right-desktop="24" data-bottom-desktop="96" data-right-mobile="16" data-bottom-mobile="84">
+    <img class="interaction-complaint-icon" src="static/interaction-icon.svg" alt="" aria-hidden="true" width="18" height="18">
+    <span>投诉举报</span>
+  </a>
+
+  <script src="static/main.js" defer></script>
+  <script src="static/interaction.js" defer></script>
+</body>
+</html>

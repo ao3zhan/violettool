@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>联系客服 - 紫罗兰工具箱</title>
+  <meta name="description" content="紫罗兰工具箱客服入口：提交使用问题、刷机包与版本咨询、功能建议或合作反馈，客服会在工作时间内回复。">
+  <meta name="keywords" content="紫罗兰工具箱,联系客服,使用问题,刷机咨询,反馈">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#6D3FA8">
+  <link rel="canonical" href="https://www.violettool.cn/contact.html">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="apple-touch-icon" href="imagse/viole_logo.png">
+  <link rel="stylesheet" href="static/interaction.css">
+  <link rel="stylesheet" href="static/styles.css">
+  <script src="static/interaction.js" defer></script>
+</head>
+<body class="interaction-complaint-page viole-doc-page">
+  <main class="complaint-page">
+    <div class="viole-page-nav">
+      <a class="brand" href="index.html" aria-label="返回紫罗兰工具箱首页">
+        <img src="imagse/viole_logo.png" alt="紫罗兰工具箱图标" width="34" height="34">
+        <span>紫罗兰工具箱</span>
+      </a>
+      <a class="back" href="index.html">返回首页</a>
+    </div>
+    <header class="complaint-head">
+      <h1>联系客服</h1>
+      <p>使用问题、版本咨询与功能建议，都可以从这里提交。</p>
+    </header>
+    <section class="complaint-card">
+      <article class="viole-doc">
+        <p>为了更快定位问题，请在留言中写清设备型号、系统版本、使用的是哪一项功能，以及日志里出现的那一行提示。涉及刷机包的问题，请同时说明文件名与版本号；如果已经尝试过其它方案，也可以一并写上前后的变化。</p>
+        <div class="viole-contact-grid">
+          <div>
+            <span>客服邮箱</span>
+            <b>support@www.violettool.cn</b>
+          </div>
+          <div>
+            <span>回复时效</span>
+            <b>1-2 个工作日</b>
+          </div>
+          <div>
+            <span>服务时间</span>
+            <b>每天 09:00-22:00</b>
+          </div>
+        </div>
+        <p>请勿在留言中发送账号密码、短信验证码、支付信息或完整的身份证件照片。设备资料与备份文件建议留在本地，不要通过留言上传。</p>
+      </article>
+
+      <div class="form-message success" id="contact-feedback" hidden>提交成功，客服会尽快回复您</div>
+      <form method="post" action="#" autocomplete="off" novalidate data-viole-contact-form>
+        <div class="website-field" aria-hidden="true">
+          <label>网站<input type="text" name="website" value="" tabindex="-1" autocomplete="off"></label>
+        </div>
+        <div class="field">
+          <label class="field-label" for="contact-name"><span class="required">*</span>您的称呼</label>
+          <input id="contact-name" type="text" name="name" maxlength="40" value="" placeholder="怎么称呼您">
+        </div>
+        <div class="field">
+          <label class="field-label" for="contact-way"><span class="required">*</span>联系方式</label>
+          <p class="field-tip">请留下您的邮箱、手机或QQ号，便于客服回复</p>
+          <input id="contact-way" type="text" name="contact" maxlength="150" value="" placeholder="邮箱、手机或QQ">
+        </div>
+        <div class="field">
+          <label class="field-label" for="contact-content"><span class="required">*</span>留言内容</label>
+          <p class="field-tip">请写清设备型号、系统版本、功能入口和问题现象</p>
+          <textarea id="contact-content" name="content" maxlength="2000" placeholder="请详细描述您遇到的问题..."></textarea>
+        </div>
+        <div class="actions">
+          <button class="submit" type="submit">提交留言</button>
+          <a class="back" href="privacy.html">隐私协议</a>
+        </div>
+      </form>
+    </section>
+  </main>
+</body>
+</html>
